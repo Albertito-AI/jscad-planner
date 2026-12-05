@@ -7,7 +7,9 @@
     "url": "https://github.com/tscircuit/jscad-planner"
   },
   "scripts": {
-    "build": "tsup ./lib/index.ts --dts --sourcemap"
+    "build": "tsup ./lib/index.ts --dts --sourcemap",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.3",
