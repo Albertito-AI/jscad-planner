@@ -1,0 +1,8 @@
+{
+  "project": "jscad-planner",
+  "sources": [
+    "README.md",
+    "lib/resolve-reference-planes.ts"
+  ],
+  "sample_query": "reference plane"
+}
